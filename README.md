@@ -22,30 +22,37 @@ Detected classes include:
 
 ---
 
-## 📂 Project Structure
-object-detection
-┣ models
-┃ ┣ deploy.prototxt
-┃ ┗ mobilenet_iter_73000.caffemodel
-┣ object_detection.py
-┗ README.md
+📁 Project Structure
+📦 object-detection  
+┣ 📂 models  
+┃ ┣ deploy.prototxt  
+┃ ┗ mobilenet_iter_73000.caffemodel  
+┣ main.py  
+┗ README.md  
 
 
 ---
 
-## 📦 Installation
+📦 Installation
+Install required packages:
 
-Install dependencies:
-```bash
-pip install opencv-python numpy imutils
+pip install opencv-python imutils numpy
+
+---
 
 ▶️ Run the Program
+
 python object_detection.py
 
+---
+
 Then choose:
+
 1 → Webcam
 2 → Image
 3 → Video
+
+---
 
 🎯 Output
 
@@ -55,7 +62,9 @@ Confidence % displayed
 
 Smooth video rendering
 
-Press q to exit.
+Press q to exit
+
+---
 
 🛠 Tech Stack
 
@@ -67,6 +76,8 @@ MobileNet-SSD (Caffe)
 
 NumPy
 
+---
+
 📌 Use Cases
 
 Smart surveillance
@@ -75,7 +86,25 @@ ML learning projects
 
 Real-time vision applications
 
+---
+
 ✨ Author
 
-Developed by Sehar Mehak Shariff A
+Developed by Sehar Mehak Shariff
+
+### 🔥 Why this works
+✔ `##` makes headings  
+✔ triple backticks ``` create code-blocks  
+✔ dashes `-` create bullet points  
+✔ bold formatting works
+
+---
+
+## 💡 Tip
+Whenever you show commands, **always use code-blocks** like:
+
+```bash
+pip install ...
+
+
 
